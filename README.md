@@ -1,3 +1,5 @@
+
+
 #Introduction
 This repository contains code samples for Michael Nielsen's book [Neural Networks and Deep Learning][1].
 
@@ -96,7 +98,7 @@ The differences between two versions are
 What's more, the syntax of 'print' in python3.x need to followed by a pair of parent parentheses.
 
 In the end of this file, I type some statements to run this network. So if you want to see the effect of this
-network, the only thing you just need to do is type the following command on your Bash.
+network, the only thing you just need to do is type the following command on your Bash from the `chapter1_2` directory.
 
 	python Network.py
 	
@@ -119,5 +121,3 @@ network, the only thing you just need to do is type the following command on you
 [16]: ./chapter1_2/Network.py#L90
 [17]: http://www.deeplearning.net/software/theano/
 [18]: http://www.lfd.uci.edu/~gohlke/pythonlibs/
-
-
